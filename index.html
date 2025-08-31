@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Portfólio • Lucas Viana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="header" id="topo">
+      <a class="brand" href="#topo">
+        <span class="brand__avatar" id="brandAvatar" aria-hidden="true"
+          >👨‍💻</span
+        >
+        <span class="brand__text"
+          ><span id="brandName">Lucas Viana</span
+          ><small id="brandRole">Cargo</small></span
+        >
+      </a>
+      <nav class="nav" aria-label="principal">
+        <button
+          id="themeToggle"
+          class="btn btn--ghost"
+          aria-label="Trocar tema"
+        >
+          🌓
+        </button>
+        <button
+          id="menuToggle"
+          class="btn btn--ghost hamburger"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="siteNav" class="nav__list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#experiencia">Experiência</a></li>
+          <li><a href="#educacao">Educação</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero reveal" id="perfil">
+        <div class="hero__content">
+          <img
+            id="profilePhoto"
+            class="hero__avatar"
+            src="assets/img/avatar.svg"
+            alt="Foto de perfil"
+          />
+          <div>
+            <h1 id="heroName"></h1>
+            <p id="heroRole" class="muted"></p>
+            <p id="heroBio">.</p>
+            <div class="hero__cta">
+              <a id="btnContato" class="btn" href="#contato">Fale comigo</a>
+              <a
+                id="btnCV"
+                class="btn btn--outline"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                >Baixar CV</a
+              >
+            </div>
+            <ul id="socialList" class="social"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="sobre">
+        <h2>Sobre</h2>
+        <div id="aboutText" class="prose"></div>
+        <ul class="chips" id="highlights"></ul>
+      </section>
+
+      <section class="section reveal" id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+          <div class="card">
+            <h3>Hard skills</h3>
+            <ul id="hardSkills" class="skill-list"></ul>
+          </div>
+          <div class="card">
+            <h3>Soft skills</h3>
+            <ul id="softSkills" class="skill-list"></ul>
+          </div>
+          <div class="card">
+            <h3>Idiomas</h3>
+            <ul id="languages" class="skill-list"></ul>
+          </div>
+          <div class="card">
+            <h3>Certificações</h3>
+            <ul id="certs" class="cert-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="projetos">
+        <h2>Projetos</h2>
+        <div id="projectGrid" class="grid"></div>
+      </section>
+
+      <section style="display: none" class="section reveal" id="experiencia">
+        <h2>Experiência</h2>
+        <div id="timelineExp" class="timeline"></div>
+      </section>
+
+      <section class="section reveal" id="educacao">
+        <h2>Educação</h2>
+        <div id="timelineEdu" class="timeline"></div>
+      </section>
+
+      <section class="section reveal" id="contato">
+        <h2>Contato</h2>
+        <div class="contact">
+          <form
+            id="contactForm"
+            class="card"
+            aria-label="formulário de contato"
+          >
+            <label>Nome<input name="name" required /></label>
+            <label>Email<input type="email" name="email" required /></label>
+            <label
+              >Mensagem<textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="btn" type="submit">Enviar</button>
+            <p
+              id="contactMsg"
+              class="muted"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+          <div class="card">
+            <h3>Links</h3>
+            <ul id="contactLinks" class="contact-list"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        &copy; <span id="year"></span> <span id="footerName">Seu Nome</span>.
+      </p>
+    </footer>
+
+    <script src="assets/data/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
